@@ -1,0 +1,42 @@
+{
+  "title": "Binary Search",
+  "mode_used": "visual",
+  "depth_level": "student",
+  "learning_objectives": [
+    "Understand logarithmic time complexity O(log n)",
+    "Identify midpoint calculation and boundary updates"
+  ],
+  "explanation_md": "Binary search halves the search space on every step in a sorted array, achieving $O(\\log n)$ time using [[Divide and Conquer]] and [[Midpoint Indexing]].",
+  "concept_chips": [
+    {
+      "term": "Divide and Conquer",
+      "parent_topic": "Binary Search",
+      "micro_def": "Splitting a problem into smaller independent subproblems."
+    },
+    {
+      "term": "Midpoint Indexing",
+      "parent_topic": "Binary Search",
+      "micro_def": "Computing mid = left + (right - left) // 2 to avoid overflow."
+    }
+  ],
+  "widgets": [
+    {
+      "type": "quiz",
+      "title": "Complexity Check",
+      "data": {
+        "question": "What is the worst-case time complexity of Binary Search?",
+        "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+        "correct_index": 1,
+        "explanation": "Each comparison eliminates half of the remaining elements."
+      }
+    }
+  ],
+  "next_actions": [
+    {
+      "label": "Catch My Lie",
+      "intent": "flaw",
+      "prompt": "Give me a 1-bug Spot-the-Flaw challenge on Binary Search."
+    }
+  ]
+}
+

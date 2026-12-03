@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A focused workspace for learning, practice, and study planning.">
+<title>ZENO AI — Learning workspace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.10.0/styles/github-dark.min.css" id="hljs-dark">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.10.0/styles/github.min.css" id="hljs-light" disabled>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/highlight.js@11.10.0/lib/common.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+<aside id="sidebar">
+  <button class="brand" data-view="chat"><span class="brand-mark" data-icon="layers"></span><span>ZENO AI<small>LEARNING WORKSPACE</small></span></button>
+  <button class="new" id="new"><i data-icon="plus"></i> New session <kbd>+</kbd></button>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav"></nav>
+  <div class="history">
+    <div class="nav-label history-label">RECENT SESSIONS <i data-icon="clock"></i></div>
+    <div id="history"></div>
+  </div>
+  <footer class="side-footer"><div class="avatar">S</div><div><strong>Student workspace</strong><small>Personal space</small></div></footer>
+</aside>
+<main>
+  <header class="top"><button class="icon menu" id="menu" aria-label="Toggle sidebar" data-icon="panel"></button><span class="divider"></span><strong id="title">Learning Agent</strong><div class="top-right"><span class="status" id="status"><b></b> Connecting…</span><button class="icon" id="theme" aria-label="Toggle color theme" data-icon="sun"></button></div></header>
+  <div id="stage">
+    <canvas id="waves" aria-hidden="true"></canvas>
+    <div id="content"></div>
+    <div class="compose-wrap" id="compose-wrap">
+      <form id="composer">
+        <div id="file-chip" hidden></div>
+        <textarea id="prompt" aria-label="Message" rows="1" placeholder="Ask anything you’re curious about…"></textarea>
+        <div class="compose-tools">
+          <input id="file" type="file" accept=".txt,.md,.csv,.json" hidden>
+          <button type="button" class="icon attach" id="attach" aria-label="Attach text notes" data-icon="clip"></button>
+          <span class="divider"></span>
+          <label class="mode"><i data-icon="spark"></i><select id="mode" aria-label="Learning mode"><option>Tutor mode</option><option>Quiz mode</option><option>Study plan</option><option>Summarize notes</option></select><i data-icon="chevron"></i></label>
+          <button class="send" id="send" aria-label="Send message" data-icon="send"></button>
+        </div>
+      </form>
+      <div class="compose-note">Your sessions are saved to the local workspace.</div>
+    </div>
+  </div>
+</main>
+</div>
+</body>
+</html>
